@@ -21,15 +21,15 @@ export const Comunidad = () => {
     >
       {/* Título */}
       <div className="text-center mb-14">
-        <p className="text-yellow-300 font-semibold tracking-[0.3em] uppercase mb-2">
+        <p className="text-[#F5EBD0] font-semibold tracking-[0.3em] uppercase mb-2">
           Comunidad
         </p>
 
-        <h1 className="text-4xl md:text-5xl font-bold text-white">
+        <h1 className="text-4xl md:text-5xl font-bold text-[#FFFFFF]">
           Nuestros Equipos
         </h1>
 
-        <div className="w-24 h-1 bg-yellow-300 mx-auto mt-4 rounded-full" />
+        <div className="w-24 h-1 bg-[#F5EBD0] mx-auto mt-4 rounded-full" />
       </div>
 
       {/* Banners */}
@@ -66,8 +66,8 @@ export const Comunidad = () => {
                         absolute
                         inset-0
                         bg-gradient-to-r
-                        from-black/90
-                        via-black/40
+                        from-[#22213E]/95
+                        via-[#263149]/55
                         to-transparent
                         "
                     />
@@ -88,7 +88,7 @@ export const Comunidad = () => {
                             text-3xl
                             md:text-5xl
                             font-bold
-                            text-white
+                            text-[#FFFFFF]
                             uppercase
                             tracking-wider
                             "
@@ -101,7 +101,7 @@ export const Comunidad = () => {
                             mt-4
                             h-1
                             w-16
-                            bg-yellow-300
+                            bg-[#F5EBD0]
                             rounded-full
                             transition-all
                             duration-500
@@ -112,7 +112,7 @@ export const Comunidad = () => {
                         <p
                             className="
                             mt-4
-                            text-white/80
+                            text-[#F5EBD0]/90
                             max-w-lg
                             text-sm
                             md:text-base

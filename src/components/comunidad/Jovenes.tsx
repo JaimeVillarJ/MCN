@@ -35,20 +35,20 @@ export const Jovenes = () => {
     <section className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 lg:py-24">
       {/* Título */}
       <div className="text-center mb-10 md:mb-16">
-        <p className="text-yellow-300 uppercase tracking-[0.3em] text-xs sm:text-sm font-semibold">
+        <p className="text-[#F5EBD0] uppercase tracking-[0.3em] text-xs sm:text-sm font-semibold">
           Comunidad
         </p>
 
-        <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold text-white">
+        <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold text-[#FFFFFF]">
           Equipo de Caballeros
         </h1>
 
-        <p className="mt-6 text-base sm:text-lg md:text-2xl text-white max-w-4xl mx-auto px-2">
+        <p className="mt-6 text-base sm:text-lg md:text-2xl text-[#FFFFFF]/90 max-w-4xl mx-auto px-2">
           Comunícate con los miembros del equipo de caballeros para fortalecer
           tu relación y crecer juntos en la fe.
         </p>
 
-        <div className="w-20 md:w-24 h-1 bg-yellow-300 mx-auto mt-5 rounded-full" />
+        <div className="w-20 md:w-24 h-1 bg-[#F5EBD0] mx-auto mt-5 rounded-full" />
       </div>
 
       {/* Grid de ProfileCards */}
@@ -66,10 +66,10 @@ export const Jovenes = () => {
             enableTilt={true}
             enableMobileTilt={false}
             onContactClick={() => console.log('Contact clicked')}
-            behindGlowColor="rgba(125, 190, 255, 0.67)"
+            behindGlowColor="rgba(245, 235, 208, 0.45)"
             iconUrl="/assets/demo/iconpattern.png"
             behindGlowEnabled
-            innerGradient="linear-gradient(145deg,#60496e8c 0%,#71C4FF44 100%)"
+            innerGradient="linear-gradient(145deg,#263149cc 0%,#22213Eee 100%)"
           />
         ))}
       </div>

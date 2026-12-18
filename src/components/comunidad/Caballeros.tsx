@@ -61,8 +61,8 @@ export const Caballeros = () => {
     title: caballero.nombres,
     subtitle: "Equipo de Caballeros",
     handle: "@caballeros",
-    borderColor: "#FACC15",
-    gradient: "linear-gradient(145deg, #FACC15, #1E3A8A)",
+    borderColor: "#F5EBD0",
+    gradient: "linear-gradient(145deg, #263149, #22213E)",
     url: "#",
   }));
 
@@ -70,20 +70,20 @@ export const Caballeros = () => {
     <section className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 lg:py-24">
       {/* Título */}
       <div className="text-center mb-10 md:mb-16">
-        <p className="text-yellow-300 uppercase tracking-[0.3em] text-xs sm:text-sm font-semibold">
+        <p className="text-[#F5EBD0] uppercase tracking-[0.3em] text-xs sm:text-sm font-semibold">
           Comunidad
         </p>
 
-        <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold text-white">
+        <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold text-[#FFFFFF]">
           Equipo de Caballeros
         </h1>
 
-        <p className="mt-6 text-base sm:text-lg md:text-2xl text-white max-w-4xl mx-auto px-2">
+        <p className="mt-6 text-base sm:text-lg md:text-2xl text-[#FFFFFF]/90 max-w-4xl mx-auto px-2">
           Comunícate con los miembros del equipo de caballeros para fortalecer
           tu relación y crecer juntos en la fe.
         </p>
 
-        <div className="w-20 md:w-24 h-1 bg-yellow-300 mx-auto mt-5 rounded-full" />
+        <div className="w-20 md:w-24 h-1 bg-[#F5EBD0] mx-auto mt-5 rounded-full" />
       </div>
 
       {/* ChromaGrid */}

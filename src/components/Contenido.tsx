@@ -58,10 +58,10 @@ export const Contenido: React.FC = () => {
       <div className="max-w-6xl mx-auto my-12 p-4">
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {[1, 2, 3, 4, 5, 6].map((n) => (
-            <div key={n} className="bg-white rounded-2xl p-3 animate-pulse border border-slate-100">
-              <div className="bg-slate-200 aspect-video rounded-xl w-full mb-3" />
-              <div className="h-4 bg-slate-200 rounded w-3/4 mb-2" />
-              <div className="h-3 bg-slate-200 rounded w-1/2" />
+            <div key={n} className="bg-[#FFFFFF] rounded-2xl p-3 animate-pulse border border-[#F5EBD0]/40">
+              <div className="bg-[#F5EBD0]/50 aspect-video rounded-xl w-full mb-3" />
+              <div className="h-4 bg-[#263149]/20 rounded w-3/4 mb-2" />
+              <div className="h-3 bg-[#263149]/15 rounded w-1/2" />
             </div>
           ))}
         </div>
@@ -72,8 +72,8 @@ export const Contenido: React.FC = () => {
   // Si las variables no existen en el .env, avisamos de forma clara
   if (error || !API_KEY || !CHANNEL_ID) {
     return (
-      <div className="max-w-md mx-auto my-12 p-6 bg-red-50 border border-red-200 rounded-2xl text-center">
-        <p className="text-sm font-medium text-red-800">
+      <div className="max-w-md mx-auto my-12 p-6 bg-[#22213E] border border-[#F5EBD0]/40 rounded-2xl text-center shadow-lg">
+        <p className="text-sm font-medium text-[#F5EBD0]">
           {error || 'Faltan las variables de entorno. Verifica tu archivo .env en la raíz.'}
         </p>
       </div>
@@ -84,10 +84,11 @@ export const Contenido: React.FC = () => {
     <div className="max-w-6xl mx-auto my-12 p-4">
       {/* Encabezado */}
       <div className="text-center mb-12">
-        <h2 className="text-3xl font-extrabold text-slate-800 mt-3 tracking-tight">
+        <h2 className="text-3xl font-extrabold text-[#FFFFFF] mt-3 tracking-tight">
           CLINICA ESPIRITUAL PARA EL ALMA
         </h2>
-        <p className="text-slate-500 mt-2 text-sm">
+        <div className="mx-auto mt-3 h-1 w-24 rounded-full bg-[#F5EBD0]" />
+        <p className="text-[#F5EBD0]/85 mt-3 text-sm">
           Explora los contenidos más recientes transmitidos en nuestra plataforma.
         </p>
       </div>
@@ -100,18 +101,18 @@ export const Contenido: React.FC = () => {
             href={`https://www.youtube.com/watch?v=${video.id.videoId}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="group bg-white rounded-2xl p-3 border border-slate-100 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between"
+            className="group bg-[#FFFFFF] rounded-2xl p-3 border border-[#F5EBD0]/40 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
           >
             <div>
               {/* Miniatura */}
-              <div className="relative aspect-video rounded-xl overflow-hidden bg-slate-100 mb-3">
+              <div className="relative aspect-video rounded-xl overflow-hidden bg-[#22213E]/10 mb-3">
                 <img
                   src={video.snippet.thumbnails.medium.url}
                   alt={video.snippet.title}
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-black/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                  <div className="bg-white/90 p-2 rounded-full shadow-md text-slate-800">
+                <div className="absolute inset-0 bg-[#22213E]/30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                  <div className="bg-[#F5EBD0] p-2 rounded-full shadow-md text-[#22213E]">
                     <svg className="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24">
                       <path d="M8 5v14l11-7z" />
                     </svg>
@@ -120,13 +121,13 @@ export const Contenido: React.FC = () => {
               </div>
 
               {/* Título */}
-              <h4 className="font-bold text-slate-800 text-sm line-clamp-2 group-hover:text-indigo-600 transition-colors leading-tight">
+              <h4 className="font-bold text-[#22213E] text-sm line-clamp-2 group-hover:text-[#263149] transition-colors leading-tight">
                 {video.snippet.title}
               </h4>
             </div>
 
             {/* Descripción sutil */}
-            <p className="text-[11px] text-slate-400 mt-3 line-clamp-1 border-t border-slate-50 pt-2">
+            <p className="text-[11px] text-[#263149]/70 mt-3 line-clamp-1 border-t border-[#F5EBD0]/60 pt-2">
               {video.snippet.description || 'Ver en YouTube'}
             </p>
           </a>

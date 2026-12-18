@@ -16,7 +16,7 @@ import { Contenido } from "./components/Contenido";
 function App() {
   return (
     <BrowserRouter>
-      <div className="relative w-full bg-[#807e65]">
+      <div className="relative w-full bg-gradient-to-b from-[#22213E] via-[#263149] to-[#22213E] text-[#FFFFFF]">
         <Header />
 
         <main className="relative z-10 flex flex-col min-h-screen">

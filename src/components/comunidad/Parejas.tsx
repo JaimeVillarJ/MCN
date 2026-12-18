@@ -39,18 +39,18 @@ export const Parejas = () => {
     <section className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
       {/* Título */}
       <div className="text-center mb-12 md:mb-16">
-        <p className="text-yellow-300 uppercase tracking-[0.3em] text-sm font-semibold">
+        <p className="text-[#F5EBD0] uppercase tracking-[0.3em] text-sm font-semibold">
           Comunidad
         </p>
 
-        <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold text-white">
+        <h1 className="mt-3 text-3xl sm:text-4xl md:text-5xl font-bold text-[#FFFFFF]">
           Equipo de Parejas
         </h1>
-        <p className="mt-15 text-3xl sm:text-4xl md:text-3xl font-bold text-white">
+        <p className="mt-15 text-3xl sm:text-4xl md:text-3xl font-bold text-[#FFFFFF]/90">
           Comunicate con los miembros del equipo de parejas para fortalecer tu relación y crecer juntos en la fe.
         </p>
 
-        <div className="w-20 md:w-24 h-1 bg-yellow-300 mx-auto mt-5 rounded-full" />
+        <div className="w-20 md:w-24 h-1 bg-[#F5EBD0] mx-auto mt-5 rounded-full" />
       </div>
 
       {/* Grid Responsive */}
@@ -96,9 +96,10 @@ export const Parejas = () => {
                       px-4
                       py-2
                       rounded-xl
-                      bg-black/50
+                      bg-[#22213E]/80
+                      border border-[#F5EBD0]/35
                       backdrop-blur-sm
-                      text-white
+                      text-[#F5EBD0]
                       text-lg
                       sm:text-xl
                       md:text-2xl
