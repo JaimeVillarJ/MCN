@@ -144,12 +144,11 @@ export const Contactanos: React.FC = () => {
           <div className="bg-[#22213E]/75 backdrop-blur-md p-6 rounded-2xl border border-[#F5EBD0]/20 shadow-xl text-left">
             <h3 className="text-lg font-bold text-[#F5EBD0] mb-4 border-b border-[#F5EBD0]/20 pb-2">📍 Nuestra Ubicación</h3>
             <p className="text-sm text-[#FFFFFF] font-medium">Sede Principal de la Iglesia</p>
-            <p className="text-xs text-[#F5EBD0]/85 mt-1">Av. Principal Calle Falsa #123-45</p>
-            <p className="text-xs text-[#F5EBD0]/85">Bogota, Colombia</p>
+            <p className="text-xs text-[#F5EBD0]/85 mt-1">Calle 7 Sur #7A-18</p>
+            <p className="text-xs text-[#F5EBD0]/85">Bogotá, Colombia</p>
             
             <div className="mt-4 flex flex-col space-y-1 text-xs text-[#FFFFFF]/90">
-              <p><strong>📞 Teléfono:</strong> (601) 123-4567</p>
-              <p><strong>✉️ Correo:</strong> contacto@tuiglesia.org</p>
+              <p><strong>📞 Teléfono:</strong> 317-352-3359</p>
             </div>
           </div>
 
@@ -162,7 +161,7 @@ export const Contactanos: React.FC = () => {
                 <span className="text-[#F5EBD0] font-bold">8:00 AM / 10:00 AM</span>
               </div>
               <div className="flex justify-between items-center border-b border-[#F5EBD0]/10 pb-1">
-                <span className="text-[#FFFFFF] font-semibold">Viernes (Noche de Milagros)</span>
+                <span className="text-[#FFFFFF] font-semibold">Miércoles (Noche de Milagros)</span>
                 <span className="text-[#F5EBD0]">7:00 PM</span>
               </div>
               <div className="flex justify-between items-center">

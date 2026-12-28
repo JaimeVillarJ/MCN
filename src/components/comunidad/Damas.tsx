@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 
-import pareja1 from "../../../public/assets/pareja1.jpg";
-import pareja2 from "../../../public/assets/pareja2.jpg";
-import pareja3 from "../../../public/assets/pareja3.jpg";
-import pareja4 from "../../../public/assets/pareja4.jpg";
-import pareja5 from "../../../public/assets/pareja5.jpg";
-import pareja6 from "../../../public/assets/pareja6.jpg";
+import pareja1 from "../../../public/assets/equipos/damas1.jpg";
+import pareja2 from "../../../public/assets/equipos/damas2.jpg";
+import pareja3 from "../../../public/assets/equipos/damas3.jpg";
+import pareja4 from "../../../public/assets/equipos/damas4.jpg";
+import pareja5 from "../../../public/assets/equipos/damas5.jpg";
+import pareja6 from "../../../public/assets/equipos/damas6.jpg";
 
 import ChromaGrid from "../ChromaGrid";
 

@@ -5,27 +5,27 @@ import ProfileCard from "../ProfileCard";
 // por lo que no es necesario importarlas arriba.
 const caballeros = [
   {
-    imagen: "/assets/pareja1.jpg",
+    imagen: "/assets/equipos/jovenes1.jpg",
     nombres: "Juan Pérez",
   },
   {
-    imagen: "/assets/pareja2.jpg",
+    imagen: "/assets/equipos/jovenes2.jpg",
     nombres: "Carlos Rodríguez",
   },
   {
-    imagen: "/assets/pareja3.jpg",
+    imagen: "/assets/equipos/jovenes3.jpg",
     nombres: "Luis Fernández",
   },
   {
-    imagen: "/assets/pareja4.jpg",
+    imagen: "/assets/equipos/jovenes4.jpg",
     nombres: "Miguel Sánchez",
   },
   {
-    imagen: "/assets/pareja5.jpg",
+    imagen: "/assets/equipos/jovenes5.jpg",
     nombres: "David Ramírez",
   },
   {
-    imagen: "/assets/pareja6.jpg",
+    imagen: "/assets/equipos/jovenes6.jpg",
     nombres: "Javier Morales",
   },
 ];

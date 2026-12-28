@@ -21,18 +21,18 @@ export const Donaciones: React.FC = () => {
   const platforms: PaymentCardProps[] = [
     {
       name: 'Nequi',
-      number: '300 123 4567',
+      number: '317 352 3359',
       // Logo oficial o texto representativo (puedes cambiarlo por tu asset local)
       logoUrl: 'https://images.unsplash.com/photo-1614680376593-902f74fa0d41?w=100&auto=format&fit=crop&q=60', // Placeholder elegante
-      qrUrl: 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=nequi-example',
+      qrUrl: '/assets/qr-mcn.png',
       brandColor: 'bg-gradient-to-br from-[#22213E] via-[#263149] to-[#22213E]',
       textColor: 'text-[#F5EBD0]'
     },
     {
       name: 'Daviplata',
-      number: '310 987 6543',
+      number: '317 352 3359',
       logoUrl: 'https://images.unsplash.com/photo-1614680376739-414d95ff43df?w=100&auto=format&fit=crop&q=60', // Placeholder elegante
-      qrUrl: 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=daviplata-example',
+      qrUrl: '/assets/qr-mcn.png',
       brandColor: 'bg-gradient-to-br from-[#263149] via-[#22213E] to-[#263149]',
       textColor: 'text-[#F5EBD0]'
     }
@@ -108,7 +108,7 @@ export const Donaciones: React.FC = () => {
                 <img
                   src={platform.qrUrl}
                   alt={`QR ${platform.name}`}
-                  className="w-28 h-28 object-contain"
+                  className="w-36 h-40 object-contain"
                 />
                 <span className="text-[10px] text-[#263149] font-semibold mt-1.5 uppercase tracking-wide">
                   Escanear QR

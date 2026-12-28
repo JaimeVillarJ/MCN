@@ -55,9 +55,8 @@ export const Footer = () => {
               </h4>
 
               <div className="space-y-3 text-[#FFFFFF]/80">
-                <p>📍 Calle 7 Sur # 7A-18</p>
-                <p>📞 +57 300 123 4567</p>
-                <p>✉️ contacto@iglesia.com</p>
+                <p>📍 Calle 7 Sur #7A-18</p>
+                <p>📞 317-352-3359</p>
               </div>
             </div>
 
