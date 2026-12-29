@@ -1,6 +1,8 @@
 
 /* import OrbitImages from "./OrbitImages" */
 
+import labelImg from "../../public/assets/label.jpeg";
+
 export const Inicio = () => {
   /* const images = [
         "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80",
@@ -26,7 +28,7 @@ export const Inicio = () => {
             /> */}
 
             <img
-              src="./assets/label.jpeg"
+              src={labelImg}
               alt="frase"
               className="
                 mt-16

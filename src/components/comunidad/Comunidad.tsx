@@ -1,12 +1,16 @@
 import parejas from '../../../public/assets/parejas.jpg';
+import caballerosLogo from '../../../public/assets/redes/caballeros-logo.png';
+import damasLogo from '../../../public/assets/redes/damas-logo.png';
+import jovenesLogo from '../../../public/assets/redes/jovenes-logo.png';
+import adolescentesLogo from '../../../public/assets/redes/adolescentes-logo.png';
 import { Link } from "react-router-dom";
 
 const equipos = [
-  { nombre: 'Caballeros', imagen: '/assets/redes/caballeros-logo.png', ruta: '/caballeros', isLogo: true },
-  { nombre: 'Damas', imagen: '/assets/redes/damas-logo.png', ruta: '/damas', isLogo: true },
+  { nombre: 'Caballeros', imagen: caballerosLogo, ruta: '/caballeros', isLogo: true },
+  { nombre: 'Damas', imagen: damasLogo, ruta: '/damas', isLogo: true },
   { nombre: 'Parejas', imagen: parejas, ruta: '/parejas', isLogo: false },
-  { nombre: 'Jóvenes', imagen: '/assets/redes/jovenes-logo.png', ruta: '/jovenes', isLogo: true },
-  { nombre: 'Adolescentes', imagen: '/assets/redes/adolescentes-logo.png', ruta: '/adolescentes', isLogo: true },
+  { nombre: 'Jóvenes', imagen: jovenesLogo, ruta: '/jovenes', isLogo: true },
+  { nombre: 'Adolescentes', imagen: adolescentesLogo, ruta: '/adolescentes', isLogo: true },
 ];
 
 export const Comunidad = () => {

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import qrMcn from '../../public/assets/qr-mcn.png';
 
 interface PaymentCardProps {
   name: string;
@@ -24,7 +25,7 @@ export const Donaciones: React.FC = () => {
       number: '317 352 3359',
       // Logo oficial o texto representativo (puedes cambiarlo por tu asset local)
       logoUrl: 'https://images.unsplash.com/photo-1614680376593-902f74fa0d41?w=100&auto=format&fit=crop&q=60', // Placeholder elegante
-      qrUrl: '/assets/qr-mcn.png',
+      qrUrl: qrMcn,
       brandColor: 'bg-gradient-to-br from-[#22213E] via-[#263149] to-[#22213E]',
       textColor: 'text-[#F5EBD0]'
     },
@@ -32,7 +33,7 @@ export const Donaciones: React.FC = () => {
       name: 'Daviplata',
       number: '317 352 3359',
       logoUrl: 'https://images.unsplash.com/photo-1614680376739-414d95ff43df?w=100&auto=format&fit=crop&q=60', // Placeholder elegante
-      qrUrl: '/assets/qr-mcn.png',
+      qrUrl: qrMcn,
       brandColor: 'bg-gradient-to-br from-[#263149] via-[#22213E] to-[#263149]',
       textColor: 'text-[#F5EBD0]'
     }

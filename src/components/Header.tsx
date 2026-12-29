@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import logoImg from '../../public/assets/logo.png';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -19,7 +20,7 @@ export default function Header() {
 
         {/* Logo */}
         <img
-          src="assets/logo.png"
+          src={logoImg}
           alt="Logo"
           className="h-16 sm:h-20 lg:h-25 w-auto"
         />

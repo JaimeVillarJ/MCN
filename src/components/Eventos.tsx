@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import ShinyText from './ShinyText';
+import convencionLideresImg from '../../public/assets/eventos/convencion-lideres-2027.jpg';
+import encuentroDamasImg from '../../public/assets/eventos/encuentro-damas-2027.jpg';
 
 interface Evento {
   id: string;
@@ -18,7 +20,7 @@ const eventoLideres: Evento = {
   categoria: 'Liderazgo',
   fecha: '21, 22 y 23 de enero',
   lugar: 'Auditorio MCN',
-  img: '/assets/eventos/convencion-lideres-2027.jpg',
+  img: convencionLideresImg,
 };
 
 const eventoDamas: Evento = {
@@ -28,7 +30,7 @@ const eventoDamas: Evento = {
   categoria: 'Damas',
   fecha: '26, 27 y 28 de febrero',
   lugar: 'Misión Cristiana para las Naciones',
-  img: '/assets/eventos/encuentro-damas-2027.jpg',
+  img: encuentroDamasImg,
 };
 
 export const Eventos = () => {

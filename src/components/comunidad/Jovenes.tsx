@@ -1,31 +1,34 @@
 import ProfileCard from "../ProfileCard";
+import jov1 from "../../../public/assets/equipos/jovenes1.jpg";
+import jov2 from "../../../public/assets/equipos/jovenes2.jpg";
+import jov3 from "../../../public/assets/equipos/jovenes3.jpg";
+import jov4 from "../../../public/assets/equipos/jovenes4.jpg";
+import jov5 from "../../../public/assets/equipos/jovenes5.jpg";
+import jov6 from "../../../public/assets/equipos/jovenes6.jpg";
 
-// Nota: Las imágenes deben estar guardadas en: public/assets/
-// En Vite, la carpeta "public" se sirve directamente desde la raíz (/), 
-// por lo que no es necesario importarlas arriba.
 const caballeros = [
   {
-    imagen: "/assets/equipos/jovenes1.jpg",
+    imagen: jov1,
     nombres: "Juan Pérez",
   },
   {
-    imagen: "/assets/equipos/jovenes2.jpg",
+    imagen: jov2,
     nombres: "Carlos Rodríguez",
   },
   {
-    imagen: "/assets/equipos/jovenes3.jpg",
+    imagen: jov3,
     nombres: "Luis Fernández",
   },
   {
-    imagen: "/assets/equipos/jovenes4.jpg",
+    imagen: jov4,
     nombres: "Miguel Sánchez",
   },
   {
-    imagen: "/assets/equipos/jovenes5.jpg",
+    imagen: jov5,
     nombres: "David Ramírez",
   },
   {
-    imagen: "/assets/equipos/jovenes6.jpg",
+    imagen: jov6,
     nombres: "Javier Morales",
   },
 ];
